@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Landing Page</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Changa+One:ital@0;1&family=Momo+Trust+Display&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Bebas Neue", sans-serif;
+            background: #ffb6c9;
+            color: #ffffff;
+        }
+
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #ffe6ed;
+            font-weight: 500;
+        }
+
+        .buy-btn {
+            background: white;
+            color: #ff3b6e;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 60px;
+        }
+
+        .left {
+            width: 40%;
+        }
+
+        .left h1 {
+            font-size: 45px;
+            line-height: 1.1;
+            color: #ffffff;
+        }
+
+        .btn-group {
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+
+        .btn-red {
+            background: #d1254d;
+            color: white;
+        }
+
+        .btn-white {
+            background: white;
+            color: #ff3b6e;
+        }
+
+        .milk-section {
+            margin-top: 25px;
+            color: white;
+            font-size: 16px;
+        }
+
+
+        .center {
+            width: 35%;
+            display: flex;
+            justify-content: center;
+            background-color: #ff7197;
+            border-radius: 250%;
+        }
+
+        .center img {
+            height: 100%;
+            width: 200px;
+
+        }
+
+
+        .right {
+            width: 20%;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .right-number {
+            font-size: 50px;
+            font-weight: bold;
+            color: #b4002d;
+        }
+
+        .right-text {
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="./logo 1.png" alt="logo">
+        </div>
+
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">About us</a>
+            <a href="#">How it's made?</a>
+            <a href="#">Our products</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <a class="buy-btn" href="#">Buy now →</a>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <!-- LEFT TEXT -->
+        <div class="left">
+            <h1>ICE CREAM<br>MADE WITH<br><span style="color:#b4002d;">PASSION</span></h1>
+
+            <div class="btn-group">
+                <button class="btn btn-red">Products</button>
+                <button class="btn btn-white">How it’s made?</button>
+            </div>
+
+            <div class="milk-section">
+                <img src="./milk.png" alt="milk">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br>
+                 sed do eiusmod tempor incididunt ut labore.</p>
+                <img src="./arrow-right 3.png" alt="arrow">
+            </div>
+        </div>
+
+        <!-- CENTER IMAGE -->
+        <div class="center">
+            <img src="./mainIcecream.png" alt="Ice Cream Stack">
+        </div>
+
+        <!-- RIGHT STATS -->
+        <div class="right">
+            <div class="right-number">16</div>
+            <div class="right-text">cafes</div>
+
+            <div class="right-number">23</div>
+            <div class="right-text">food trucks</div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
